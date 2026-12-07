@@ -14,3 +14,4 @@ g++ -O3 -std=c++17 blackjack.cpp -o blackjack && ./blackjack
 
 ## Planned
 Pair splitting and simulating the full round where the player and dealer hit out their hands.
+Potentially adding hi-lo counting as well.
