@@ -5,6 +5,11 @@ Calculates Expected Value (EV) for blackjack moves (Hit, Stand, Double, Surrende
 ## Build & Run
 ```bash
 g++ -O3 -std=c++17 blackjack.cpp -o blackjack && ./blackjack
+
+[enter] for next hand
+'r' to manual reshuffle
+'q' to quit
+
 ```
 
 ## Planned
